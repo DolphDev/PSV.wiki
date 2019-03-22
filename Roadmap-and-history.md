@@ -7,7 +7,7 @@
 * Features
     * More utility functions
 * 0.2.0 - Stable Release - Outdated - Late 2018
-* 0.2.1 - Bug Fix release - Completed - Early 2019
+* 0.2.1 - Bug Fix release - Current Stable - Early 2019
 
 ## Release 0.3
 * Features
