@@ -7,11 +7,11 @@
 * Features
     * More utility functions
 * 0.2.0 - Stable Release - Outdated - Late 2018
-* 0.2.1 - Bug Fix release - Current Stable - Early 2019
+* 0.2.1 - Bug Fix release - Outdated  - Early 2019
 
 ## Release 0.3
 * Features
     * Implementation of `safe_load` and `opencsv`
     * selections and addcolumns are now always threadsafe
-* 0.3.0 - Main Release - Not Released - Mid 2019
+* 0.3.0 - Main Release - Outdated - April 2019
 
