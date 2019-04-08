@@ -13,5 +13,5 @@
 * Features
     * Implementation of `safe_load` and `opencsv`
     * selections and addcolumns are now always threadsafe
-* 0.3.0 - Main Release - Outdated - April 2019
+* 0.3.0 - Main Release - Current Release - April 2019
 
